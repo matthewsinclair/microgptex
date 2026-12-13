@@ -1,0 +1,17 @@
+{
+  "id": "01M9QH7QDWPZ0J4QBYS0X86N97",
+  "ts": "2026-12-13T11:05:02.652Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "4ae56689-c892-4f39-adb9-dc95cf4c30f2",
+  "op": "wb.correct",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "held_name": "Vibe Claude",
+    "held_role": "coordinator",
+    "name": "Validation Claude",
+    "role": "validation"
+  }
+}

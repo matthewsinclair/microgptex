@@ -1,0 +1,18 @@
+{
+  "schema": "intent/board@4.1",
+  "node": {
+    "moniker": "vc",
+    "name": "Validation Claude",
+    "role": "validation",
+    "session_id": "95bd9032-0632-40ee-ba89-744f18c61fdc",
+    "heartbeat_at": "2026-12-13T11:16:15.638Z",
+    "status": "active",
+    "focus": "",
+    "claims": [],
+    "recorded_at": "2026-12-13T11:04:57.337Z",
+    "migrated_at": "2026-12-13T11:04:57.337Z"
+  },
+  "items": [],
+  "sent": [],
+  "handled": []
+}
