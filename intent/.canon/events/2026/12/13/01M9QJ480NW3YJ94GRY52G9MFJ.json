@@ -1,0 +1,15 @@
+{
+  "id": "01M9QJ480NW3YJ94GRY52G9MFJ",
+  "ts": "2026-12-13T11:20:37.141Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "4ae56689-c892-4f39-adb9-dc95cf4c30f2",
+  "op": "wb.add",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "kind": "hold",
+    "text": ".tool-versions re-pin (erlang 29.0.5 -> 29.2, elixir 1.20.3-otp-29 -> 1.20.5-otp-29) so that bin/devbin check toolchain is green: held until hv says yes. Put to the Desk on 2026-12-13 in the deps report."
+  }
+}
