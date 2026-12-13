@@ -6,7 +6,7 @@ Functional pedagogical GPT trainer in Elixir. Zero external deps. Single file: `
 
 ## Status: All Work Complete
 
-All three steel threads are Done and live under the store (`intent st list --all`). `intent st list` is empty.
+All three steel threads are Done and live under the store (`intent st list --status all`). `intent st list` is empty.
 
 - **ST0001** (implementation): Done. See ST0001's `info.md` attachment (`intent st show ST0001`)
 - **ST0002** (blog series): Done. See ST0002's `info.md` attachment (`intent st show ST0002`)

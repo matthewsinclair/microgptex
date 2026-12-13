@@ -3,8 +3,8 @@ node: vc
 name: Validation Claude
 role: validation
 session_id: 95bd9032-0632-40ee-ba89-744f18c61fdc
-heartbeat_at: 2026-12-13 11:16Z
-status: active
+heartbeat_at: 2026-12-13 11:23Z
+status: paused
 focus: ""
 claims: []
 ---
@@ -21,8 +21,7 @@ _(none)_
 
 ## Holds
 
-- Push of main (a4525e8 vc board, 66923b9 deps lock) to the 'local' remote: held until hv gives the word to push.
-- .tool-versions re-pin (erlang 29.0.5 -> 29.2, elixir 1.20.3-otp-29 -> 1.20.5-otp-29) so that bin/devbin check toolchain is green: held until hv says yes. Put to the Desk on 2026-12-13 in the deps report.
+_(none)_
 
 ## Watch-outs
 
